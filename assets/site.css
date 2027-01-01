@@ -97,3 +97,30 @@ nav.main{margin-left:0}.band{grid-template-columns:1fr}.farm{grid-template-colum
 @media(max-width:520px){.cards{grid-template-columns:1fr}.foot{grid-template-columns:1fr}
 .feats span{padding:0 .7rem}}
 @media(min-width:1800px){body{font-size:1.15rem}.wrap{max-width:96rem}}
+
+/* Precision pass vs approved concept */
+.wrap{max-width:88rem}
+.bar{padding:.65rem 0}
+.brand b{font-size:1.05rem}
+nav.main a{font-size:.88rem}
+.toggle{border:0;padding:.5rem .4rem;font-size:.82rem;color:var(--muted)}
+.search{color:var(--ink);text-decoration:none;font-size:1.05rem;padding:.5rem .2rem}
+.hero{grid-template-columns:.92fr 1.25fr;align-items:start;padding-top:2.6rem}
+h1{font-size:clamp(2.8rem,5.2vw,4.9rem)}
+.collage{gap:0;position:relative}
+.collage .room{border-radius:190px 190px 10px 10px;aspect-ratio:1.9}
+.collage .plate,.collage .saffron{margin-top:-3.2rem;border:4px solid var(--bg);height:11.5rem}
+.collage .plate{border-radius:12px 0 0 12px}
+.collage .saffron{border-radius:0 12px 12px 0}
+.feats span::before{content:"✦ ";color:var(--gold)}
+.card{background:transparent}
+.card img{aspect-ratio:1.42}
+.card a{color:var(--gold)}
+.band>div+div{border-left:1px solid var(--line);padding-left:clamp(1rem,2.5vw,2rem)}
+.foot>div{position:relative;padding-left:2.2rem}
+.foot>div::before{content:"✦";position:absolute;left:0;top:.1rem;color:var(--gold);font-size:1.15rem}
+.foot .mark{padding-left:0}
+.foot .mark::before{content:""}
+@media(max-width:760px){.hero{grid-template-columns:1fr}
+.collage .plate,.collage .saffron{height:8rem;margin-top:-1.6rem}
+.band>div+div{border-left:0;padding-left:0}}
