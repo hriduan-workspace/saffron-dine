@@ -1,4 +1,4 @@
 {
-  "baseUrl": "https://rdxsiam717-bot.github.io/saffron-dine",
+  "baseUrl": "https://hriduan-workspace.github.io/saffron-dine",
   "note": "One-place change: set baseUrl to the custom domain origin, rebuild, redeploy. Canonical, Open Graph, sitemap, robots, structured data update together. Internal links are relative."
 }

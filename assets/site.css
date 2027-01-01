@@ -157,3 +157,14 @@ h1{font-size:2.5rem}
 .feats span{border-left:0;padding:0}
 .foot>div{padding-left:1.8rem}
 }
+
+/* Footer phone rebuild */
+footer.site{padding-bottom:env(safe-area-inset-bottom)}
+@media(max-width:760px){
+.foot{grid-template-columns:1fr;gap:1.4rem;padding:2rem 0 2.6rem}
+.foot>div{padding-left:2rem;padding-right:.4rem}
+.foot>div+div{border-left:0;border-top:1px solid var(--line);padding-top:1.2rem}
+.foot .mark{text-align:left;padding-left:0}
+.foot nav{justify-content:flex-start;gap:.6rem 1.2rem}
+.foot p{max-width:34rem}
+}
