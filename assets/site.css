@@ -124,3 +124,22 @@ h1{font-size:clamp(2.8rem,5.2vw,4.9rem)}
 @media(max-width:760px){.hero{grid-template-columns:1fr}
 .collage .plate,.collage .saffron{height:8rem;margin-top:-1.6rem}
 .band>div+div{border-left:0;padding-left:0}}
+
+/* Audit cycle 2 fixes */
+.brand .s,.foot .mark .s{font-family:"Snell Roundhand","Brush Script MT","Segoe Script",cursive;font-style:normal}
+.search svg{width:1.15rem;height:1.15rem;display:block}
+.hero{align-items:center}
+.collage{gap:.45rem}
+.collage .plate,.collage .saffron{margin-top:-4.6rem;border:0;height:12.5rem;border-radius:12px}
+.sec-head{align-items:baseline}
+.card a{color:var(--burgundy)}
+[data-theme="dark"] .card a{color:var(--gold2)}
+.band{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:clamp(1.4rem,3vw,2.2rem)}
+.farm h2{font-size:clamp(1.5rem,2.6vw,2rem);line-height:1.2}
+.farm img{max-height:16rem}
+.foot .mark{text-align:right}
+.foot nav{justify-content:flex-end}
+.foot>div+div{border-left:1px solid var(--line)}
+.foot .mark{border-left:0}
+.toggle:focus-visible{outline-width:2px}
+@media(max-width:760px){.collage .plate,.collage .saffron{margin-top:-2.2rem;height:8.5rem}}
