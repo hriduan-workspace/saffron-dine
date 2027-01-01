@@ -189,3 +189,26 @@ footer.site{background:var(--panel);border-top:2px solid var(--gold);margin-top:
 .foot .mark{padding-left:0;text-align:left}
 .foot nav{justify-content:flex-start}
 .foot-base{flex-direction:column;gap:.3rem;padding-bottom:2.2rem}}
+
+/* Cut-off repair from phone screenshots */
+*{min-width:0}
+.wrap{width:100%;padding-left:max(1.25rem,env(safe-area-inset-left));padding-right:max(1.25rem,env(safe-area-inset-right))}
+.hero>*,.cards>*,.band>*,.foot>*,.farm>*{min-width:0}
+img{max-width:100%;height:auto}
+.collage img{height:100%}
+@media(max-width:1150px){
+.bar{flex-wrap:wrap}
+nav.main{margin-left:0;flex-wrap:wrap}
+.hero{grid-template-columns:1fr;gap:2rem}
+.cards{grid-template-columns:repeat(2,1fr)}
+.band{grid-template-columns:1fr}
+.band>div+div{border-left:0;padding-left:0;border-top:1px solid var(--line);padding-top:1.4rem}
+.foot{grid-template-columns:1fr 1fr}
+}
+@media(max-width:640px){
+.cards{grid-template-columns:1fr}
+.foot{grid-template-columns:1fr}
+.farm{grid-template-columns:1fr}
+h1{font-size:2.6rem}
+.sec-head{flex-direction:column;align-items:flex-start}
+}
