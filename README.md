@@ -16,3 +16,12 @@ farm supply partner. SwiftHaul is the planned delivery partner.
 
 Rebuild source lives with the owner workspace. This repository holds the
 verified static output. Imagery is cropped from the approved concept sheet.
+
+## Custom domain switch, when ready
+
+One place only: `site.config.json`, field `baseUrl`.
+Set it to the custom domain origin, for example `https://saffrondine.com`,
+rebuild, redeploy. Canonical tags, Open Graph URLs, sitemap, robots,
+structured data all update together from that single value.
+Internal links are relative, so navigation needs no edits.
+No custom domain is connected today.
